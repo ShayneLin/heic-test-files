@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "license": "CC0-1.0",
+  "cornerOrder": [
+    "top-left",
+    "top-right",
+    "bottom-left",
+    "bottom-right"
+  ],
+  "files": [
+    {
+      "path": "samples/falls-640x480.heic",
+      "width": 640,
+      "height": 480,
+      "exif": false,
+      "gps": false,
+      "author": "WXchaser",
+      "source": "https://commons.wikimedia.org/wiki/File:Long_shot_of_a_waterfall.jpg",
+      "upscaled": false,
+      "bytes": 120237,
+      "sha256": "993fdf5de7e814bf428f9c326cea3f3064c728fdb1980a907b3d163e17c8e7b7"
+    },
+    {
+      "path": "samples/mist-1280x720.heic",
+      "width": 1280,
+      "height": 720,
+      "exif": false,
+      "gps": false,
+      "author": "Wilfredor",
+      "source": "https://commons.wikimedia.org/wiki/File:Fog-covered_mountain_in_Rio_de_Janeiro,_Brazil.jpg",
+      "upscaled": false,
+      "bytes": 286377,
+      "sha256": "462a0ace3fd82e445b3a7a54bd032a1c1c972c779a3309b66cd50984c471ab84"
+    },
+    {
+      "path": "samples/mountains-1920x1080.heic",
+      "width": 1920,
+      "height": 1080,
+      "exif": false,
+      "gps": false,
+      "author": "Gb89.2",
+      "source": "https://commons.wikimedia.org/wiki/File:20190831_Montagne.jpg",
+      "upscaled": false,
+      "bytes": 618508,
+      "sha256": "97a6e11884971737065bc3f9edf49945bf5b5bd8080b78ded35e3964ea16589f"
+    },
+    {
+      "path": "samples/forest-3024x4032.heic",
+      "width": 3024,
+      "height": 4032,
+      "exif": false,
+      "gps": false,
+      "author": "Anonymous0006",
+      "source": "https://commons.wikimedia.org/wiki/File:Waterfalls_in_forest_-_Bidar.jpg",
+      "upscaled": false,
+      "bytes": 4894164,
+      "sha256": "183072b6bdb79fa2dcfb07a385460ab1a6c41a2b67569dfe8761b63ed1cc0c76"
+    },
+    {
+      "path": "samples/alpine-4032x3024.heic",
+      "width": 4032,
+      "height": 3024,
+      "exif": false,
+      "gps": false,
+      "author": "Gb89.2",
+      "source": "https://commons.wikimedia.org/wiki/File:20190831_Montagne.jpg",
+      "upscaled": false,
+      "bytes": 694618,
+      "sha256": "8ad7ee92aea36b15f6453a70de28f1c4c2f719a63f689288a86910c12b457b67"
+    },
+    {
+      "path": "samples/rio-8064x6048.heic",
+      "width": 8064,
+      "height": 6048,
+      "exif": false,
+      "gps": false,
+      "author": "Wilfredor",
+      "source": "https://commons.wikimedia.org/wiki/File:Fog-covered_mountain_in_Rio_de_Janeiro,_Brazil.jpg",
+      "upscaled": true,
+      "bytes": 5087380,
+      "sha256": "1f50dc03b4743937234d6d387e265428254a74a00dcb65fb484de678cd8cad54"
+    },
+    {
+      "path": "orientation/orientation-1.heic",
+      "width": 480,
+      "height": 320,
+      "orientation": 1,
+      "corners": "RGBY",
+      "exif": true,
+      "gps": false,
+      "bytes": 5311,
+      "sha256": "d2e00ee6c50ed51531cec667a158a5c0146a0fe4f82b9c35f6d35d7d7e4e3a51"
+    },
+    {
+      "path": "orientation/orientation-2.heic",
+      "width": 480,
+      "height": 320,
+      "orientation": 2,
+      "corners": "GRYB",
+      "exif": true,
+      "gps": false,
+      "bytes": 5321,
+      "sha256": "b407e66edbceafc15342aea3ae63925a5b3dc380573892bc3c49cad90bc25b03"
+    },
+    {
+      "path": "orientation/orientation-3.heic",
+      "width": 480,
+      "height": 320,
+      "orientation": 3,
+      "corners": "YBGR",
+      "exif": true,
+      "gps": false,
+      "bytes": 5321,
+      "sha256": "dfe9fa479affcbb456bcbe2fc8989631ddcd52a58434c3559ec6d313d297f9f8"
+    },
+    {
+      "path": "orientation/orientation-4.heic",
+      "width": 480,
+      "height": 320,
+      "orientation": 4,
+      "corners": "BYRG",
+      "exif": true,
+      "gps": false,
+      "bytes": 5321,
+      "sha256": "b71c4087bd87f096858f465ad0a6cd13540b653e733e49b543c8d93c6331478d"
+    },
+    {
+      "path": "orientation/orientation-5.heic",
+      "width": 320,
+      "height": 480,
+      "orientation": 5,
+      "corners": "RBGY",
+      "exif": true,
+      "gps": false,
+      "bytes": 5331,
+      "sha256": "cfcb6958c34f9ae4b7c7a81a2bddf467562c541c611145d4a4e922d3c00fb157"
+    },
+    {
+      "path": "orientation/orientation-6.heic",
+      "width": 320,
+      "height": 480,
+      "orientation": 6,
+      "corners": "BRYG",
+      "exif": true,
+      "gps": false,
+      "bytes": 5321,
+      "sha256": "6469213764c20050100595ff817f82135e1e0bb707c6f49da5cb342aecff3208"
+    },
+    {
+      "path": "orientation/orientation-7.heic",
+      "width": 320,
+      "height": 480,
+      "orientation": 7,
+      "corners": "YGBR",
+      "exif": true,
+      "gps": false,
+      "bytes": 5331,
+      "sha256": "c2eab4c0751ad22a5d86bd09f293f7b13363987e850a1ba88b12c77257604182"
+    },
+    {
+      "path": "orientation/orientation-8.heic",
+      "width": 320,
+      "height": 480,
+      "orientation": 8,
+      "corners": "GYRB",
+      "exif": true,
+      "gps": false,
+      "bytes": 5321,
+      "sha256": "a7fbf0d95e7f710f4a79f8da0a60d807cb0ef851a3bcb88e0fb374ca2dbf2f73"
+    },
+    {
+      "path": "metadata/clean.heic",
+      "width": 480,
+      "height": 320,
+      "corners": "RGBY",
+      "exif": false,
+      "gps": false,
+      "bytes": 5210,
+      "sha256": "8f26b9c4c5eb90d655ca81d3eaeb45a8bc07f1418fad2f7e8e51701d56948669"
+    },
+    {
+      "path": "metadata/date.heic",
+      "width": 480,
+      "height": 320,
+      "corners": "RGBY",
+      "exif": true,
+      "gps": false,
+      "dateTimeOriginal": "2001:02:03 04:05:06",
+      "bytes": 5349,
+      "sha256": "e24d2914ce739d9fbabfe6c224afa0e1ee818858492ff29115fc3fd78c83cf84"
+    },
+    {
+      "path": "metadata/date-gps.heic",
+      "width": 480,
+      "height": 320,
+      "corners": "RGBY",
+      "exif": true,
+      "gps": true,
+      "dateTimeOriginal": "2001:02:03 04:05:06",
+      "bytes": 5463,
+      "sha256": "314fd883e93f010212f03ae710ac498979c75632ffd1f67488814ee671bc4f5e"
+    }
+  ]
+}
